@@ -1,0 +1,14 @@
+package Day7;
+
+import java.util.Scanner; 
+
+public class lowtoupp {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a lowercase string: ");
+        String str = scanner.nextLine();
+        String upperCase = str.toUpperCase();
+        System.out.println(upperCase);
+        scanner.close();
+    }
+}
